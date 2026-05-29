@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:agentic-playbook-foundations.lovable.app)",
+      "WebFetch(domain:karthikasaran.github.io)",
+      "WebFetch(domain:agentic-playbook-prompting.lovable.app)",
+      "WebFetch(domain:agentic-playbook-architectures.lovable.app)",
+      "Bash(npm create:*)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(curl -o /tmp/node-install.tar.gz -fsSL \"https://nodejs.org/dist/v22.15.0/node-v22.15.0-darwin-arm64.tar.gz\")",
+      "Bash(mkdir -p ~/local/node)",
+      "Bash(tar -xzf /tmp/node-install.tar.gz -C ~/local/node --strip-components=1)",
+      "Bash(~/local/node/bin/node --version)",
+      "Bash(~/local/node/bin/npm --version)",
+      "Bash(export PATH=\"$HOME/local/node/bin:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(cd /Users/karthikasaran/Desktop/Claude Code/agent-zero-ep1)",
+      "Bash(npx tsc:*)",
+      "Bash(export PATH=\"/Users/karthikasaran/local/node/bin:$PATH\")",
+      "Bash(command -v fnm)",
+      "Bash(command -v nvm)",
+      "Bash(npm run:*)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(echo \"PATH=$PATH\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ln -sf /Users/karthikasaran/local/node/bin/node /usr/local/bin/node)",
+      "Bash(chmod +x \"/Users/karthikasaran/Desktop/Claude Code/agent-zero-ep1/run-dev.sh\" \"/Users/karthikasaran/Desktop/Claude Code/agent-zero-ep1/run-preview.sh\")",
+      "Read(//opt/homebrew/**)",
+      "Bash(brew --prefix)",
+      "Read(//Library/Frameworks/Python.framework/**)",
+      "Read(//Users/karthikasaran/Library/Python/**)",
+      "Bash(conda --version)",
+      "Bash(python3 -c \"import sys; print\\(sys.executable, sys.version\\)\")",
+      "Bash(/opt/homebrew/bin/python3.11 --version)",
+      "Bash(/opt/homebrew/bin/python3 --version)",
+      "Bash(/opt/homebrew/bin/python3.11 -m venv /Users/karthikasaran/Desktop/growth-engine2026-main/.venv)"
+    ]
+  }
+}

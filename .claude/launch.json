@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Agent Zero EP1 - Dev Server",
+      "runtimeExecutable": "/Users/karthikasaran/local/node/bin/node",
+      "runtimeArgs": ["/Users/karthikasaran/Desktop/Claude Code/agent-zero-ep1/launch-dev.js"],
+      "port": 5173
+    }
+  ]
+}
